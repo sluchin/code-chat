@@ -9,7 +9,7 @@ authors = [
 requires-python = ">=3.12"
 dependencies = [
     "google-genai>=2.31.0",
-    "httpx>=0.28.1",
+    "httpx>=0.29.0",
     "tenacity>=9.0.0",
 ]
 
